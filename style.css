@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #333;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #093b5e;
+    z-index: 1000;
+}
+
+nav .logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+.home {
+    margin-top: 80px;
+    height: calc(100vh - 80px);
+    background-color: #1e90ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.home-content {
+    text-align: center;
+}
+
+.home-content img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 4px solid white;
+}
+
+.home-content h1 {
+    font-size: 36px;
+}
+
+.home-content span {
+    color: yellow;
+}
+
+.home-content h3 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+section {
+    padding: 80px 50px;
+    text-align: center;
+    scroll-margin-top: 90px;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #0a3d62;
+}
+
+section p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.skill-box {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+}
+
+.skill-box div {
+    background: #1e90ff;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 450px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}
+
+.contact p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.contact-info {
+    text-align: center;
+    border:1px solid black;
+    align-items: center;
+}
+
+.contact-info p{
+    margin-left: 300px;
+}
+
+footer {
+    background: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 20px;
+    }
+
+    nav ul li {
+        margin-left: 15px;
+    }
+
+    .home-content h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 60px 20px;
+    }
+}
